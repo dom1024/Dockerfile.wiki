@@ -1,8 +1,8 @@
 
 # 将3rd_src文件夹压缩成压缩包
-<pre><code>
+```shell
 tar -zcvf 3rd_src.tar.gz 3rd_src
-</code></pre>
+```
 # 根据版本号制作基础镜像
 <pre><code>
 docker build -f Dockerfile-cplus-dev -t wusong1024/xone-cplus-dev:v1.0.4 .
